@@ -4,6 +4,9 @@ app/config.py
 app/main.py
 app/core/__init__.py
 app/core/logger.py
+app/models/__init__.py
+app/models/answer.py
+app/models/request.py
 app/services/__init__.py
 app/services/downloader.py
 app/services/exporter.py
