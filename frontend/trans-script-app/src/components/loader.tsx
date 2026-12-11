@@ -16,7 +16,7 @@ function Loader({ toDisplay }: LoaderProps) {
 				wrapperClass="comment-wrapper"
 				color="#4f46e5"
 			/>
-			<p>Transcription simulation...</p>
+			<p>Transcription in progress...</p>
 		</div>
 	);
 }

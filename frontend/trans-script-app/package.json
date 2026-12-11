@@ -8,9 +8,12 @@
 		"build": "tsc -b && vite build",
 		"lint": "npx biome check --write *",
 		"preview": "vite preview",
-		"tauri": "tauri"
+		"tauri": "tauri",
+		"build:sidecar": "python ../../backend/build_sidecar.py",
+		"tauri:build": "npm run build:sidecar && tauri build --config src-tauri/tauri.bundle.conf.json"
 	},
 	"dependencies": {
+		"@tauri-apps/api": "^2.13.0",
 		"react": "^19.2.8",
 		"react-dom": "^19.2.8",
 		"react-loader-spinner": "^8.0.2"

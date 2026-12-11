@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Packaged local transcription API
+/src-tauri/binaries/transcription-api-*

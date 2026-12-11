@@ -1,7 +1,9 @@
 import logging
+from pathlib import Path
+
+import imageio_ffmpeg
 import yt_dlp
 
-from pathlib import Path
 from app.config import DOWNLOAD_DIR
 
 logger = logging.getLogger(__name__)
@@ -17,6 +19,7 @@ class Downloader:
         options = {
             "format": "bestaudio/best",
             "outtmpl": output_template,
+            "ffmpeg_location": imageio_ffmpeg.get_ffmpeg_exe(),
             "postprocessors": [
                 {
                     "key": "FFmpegExtractAudio",

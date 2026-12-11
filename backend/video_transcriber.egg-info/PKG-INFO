@@ -7,6 +7,9 @@ Requires-Dist: fastapi
 Requires-Dist: uvicorn
 Requires-Dist: yt-dlp
 Requires-Dist: faster-whisper
+Requires-Dist: imageio-ffmpeg
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"
 Requires-Dist: ruff; extra == "dev"
+Provides-Extra: packaging
+Requires-Dist: pyinstaller; extra == "packaging"

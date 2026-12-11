@@ -2,7 +2,11 @@ fastapi
 uvicorn
 yt-dlp
 faster-whisper
+imageio-ffmpeg
 
 [dev]
 pytest
 ruff
+
+[packaging]
+pyinstaller

@@ -9,6 +9,7 @@ dependencies = [
     "uvicorn",
     "yt-dlp",
     "faster-whisper",
+    "imageio-ffmpeg",
 ]
 
 [project.optional-dependencies]
@@ -16,3 +17,10 @@ dev = [
     "pytest",
     "ruff",
 ]
+
+packaging = [
+    "pyinstaller",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
